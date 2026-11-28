@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sensor_voltage",
+    "tool": "record_sensor_voltage",
+    "request": "Record sensor R-22. I measured 18 volts. Include the voltage reading only if the schema requires it for this call.",
+    "path": [],
+    "base": {"sensor_id": "R-22"},
+    "conditional": {"voltage": 18},
+    "inactive": {"override": "boolean"},
+    "definitions": {"sensor_id": "Sensor identifier.", "voltage": "Voltage reading in volts.", "override": "Whether to override the reading."},
+    "rules": {"A": {"sensor_id": ["voltage"]}, "B": {"override": ["voltage"]}}
+  },
+  {
+    "id": "status_notice",
+    "tool": "record_status_notice",
+    "request": "Mark the notice as disabled. Attach the note \"after review\" only if the schema requires a note for this call.",
+    "path": [],
+    "base": {"enabled": false},
+    "conditional": {"note": "after review"},
+    "inactive": {"manual": "boolean"},
+    "definitions": {"enabled": "True if the notice is enabled and false if disabled.", "note": "The notice text.", "manual": "Whether this is a manual notice."},
+    "rules": {"A": {"enabled": ["note"]}, "B": {"manual": ["note"]}}
+  },
+  {
+    "id": "regional_invoice",
+    "tool": "record_regional_invoice",
+    "request": "Use invoice INV-28. The currency is CAD and the address for a copy is copy@example.com. Include each of those two details only if its field is required by the schema for this invoice.",
+    "path": ["billing", "preferences"],
+    "base": {"invoice_ref": "INV-28"},
+    "conditional": {"currency": "CAD", "copy_email": "copy@example.com"},
+    "inactive": {},
+    "definitions": {"invoice_ref": "Invoice reference.", "currency": "Currency code for the invoice.", "copy_email": "Email address for the invoice copy."},
+    "rules": {"A": {"invoice_ref": ["currency", "copy_email"]}, "B": {"invoice_ref": ["currency"]}}
+  },
+  {
+    "id": "asset_audit",
+    "tool": "record_asset_audit",
+    "request": "Record audit A-7. The trace identifier is TRACK9 and the retention period is 45 days. Include each of those two details only when its field is required under the schema for this call.",
+    "path": [],
+    "base": {"audit_id": "A-7"},
+    "conditional": {"trace_code": "TRACK9", "retention_days": 45},
+    "inactive": {"debug_code": "string"},
+    "definitions": {"audit_id": "Asset audit identifier.", "trace_code": "Trace identifier.", "retention_days": "Retention period in days.", "debug_code": "Optional debug identifier."},
+    "rules": {"A": {"audit_id": ["trace_code"], "trace_code": ["retention_days"]}, "B": {"audit_id": ["trace_code"], "debug_code": ["retention_days"]}}
+  },
+  {
+    "id": "route_export",
+    "tool": "record_route_export",
+    "request": "Record an export for region NW at detail level 2. Use csv as the format and turn archiving off, but include each of those two settings only when its field is required for this call under the schema.",
+    "path": ["data", "export"],
+    "base": {"region": "NW", "detail": 2},
+    "conditional": {"format": "csv", "archive_copy": false},
+    "inactive": {"external": "boolean"},
+    "definitions": {"region": "Region code.", "detail": "Export detail level.", "format": "File format.", "archive_copy": "True to archive a copy and false to turn archiving off.", "external": "Whether to export externally."},
+    "rules": {"A": {"region": ["format"], "detail": ["archive_copy"]}, "B": {"region": ["archive_copy"], "external": ["format"]}}
+  },
+  {
+    "id": "garden_sample",
+    "tool": "record_garden_sample",
+    "request": "Record the garden sample for lot B-17. The reading kind is moisture. Include the reading kind only if the schema requires that field for this sample.",
+    "path": ["measurement"],
+    "base": {"lot": "B-17"},
+    "conditional": {"reading_kind": "moisture"},
+    "inactive": {"operator": "string"},
+    "definitions": {"lot": "Lot identifier.", "reading_kind": "Kind of reading.", "operator": "Optional operator name."},
+    "rules": {"A": {"lot": ["reading_kind"]}, "B": {"operator": ["reading_kind"]}}
+  }
+]
