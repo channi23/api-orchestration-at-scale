@@ -1,0 +1,134 @@
+{
+  "arms": {
+    "per_field": {
+      "complete_pairs": 0,
+      "exact": 0,
+      "extraction_exact": 0,
+      "outcomes": {
+        "extraction_malformed": 6,
+        "incomplete_field_decisions": 6
+      },
+      "tokens": 5891,
+      "validly_selected_right_tool": 0
+    },
+    "two_groups": {
+      "complete_pairs": 3,
+      "exact": 7,
+      "extraction_exact": 2,
+      "outcomes": {
+        "correct": 7,
+        "extraction_malformed": 2,
+        "resolution_rejected": 2,
+        "valid_wrong_arguments": 1
+      },
+      "tokens": 5587,
+      "validly_selected_right_tool": 5
+    }
+  },
+  "by_intent": {
+    "assign_owner": {
+      "per_field": {
+        "A": "extraction_malformed",
+        "B": "extraction_malformed",
+        "extraction_exact": false,
+        "validly_selected_right_tool": false
+      },
+      "two_groups": {
+        "A": "correct",
+        "B": "valid_wrong_arguments",
+        "extraction_exact": false,
+        "validly_selected_right_tool": true
+      }
+    },
+    "close_resolved": {
+      "per_field": {
+        "A": "incomplete_field_decisions",
+        "B": "incomplete_field_decisions",
+        "extraction_exact": false,
+        "validly_selected_right_tool": false
+      },
+      "two_groups": {
+        "A": "resolution_rejected",
+        "B": "resolution_rejected",
+        "extraction_exact": false,
+        "validly_selected_right_tool": true
+      }
+    },
+    "completed_action": {
+      "per_field": {
+        "A": "incomplete_field_decisions",
+        "B": "incomplete_field_decisions",
+        "extraction_exact": false,
+        "validly_selected_right_tool": false
+      },
+      "two_groups": {
+        "A": "extraction_malformed",
+        "B": "extraction_malformed",
+        "extraction_exact": false,
+        "validly_selected_right_tool": false
+      }
+    },
+    "future_check": {
+      "per_field": {
+        "A": "extraction_malformed",
+        "B": "extraction_malformed",
+        "extraction_exact": false,
+        "validly_selected_right_tool": false
+      },
+      "two_groups": {
+        "A": "correct",
+        "B": "correct",
+        "extraction_exact": true,
+        "validly_selected_right_tool": true
+      }
+    },
+    "new_incident": {
+      "per_field": {
+        "A": "incomplete_field_decisions",
+        "B": "incomplete_field_decisions",
+        "extraction_exact": false,
+        "validly_selected_right_tool": false
+      },
+      "two_groups": {
+        "A": "correct",
+        "B": "correct",
+        "extraction_exact": true,
+        "validly_selected_right_tool": true
+      }
+    },
+    "page_now": {
+      "per_field": {
+        "A": "extraction_malformed",
+        "B": "extraction_malformed",
+        "extraction_exact": false,
+        "validly_selected_right_tool": false
+      },
+      "two_groups": {
+        "A": "correct",
+        "B": "correct",
+        "extraction_exact": false,
+        "validly_selected_right_tool": true
+      }
+    }
+  },
+  "input_sha256": {
+    "ledger": "7c072f69a4e62e17ada63789f8e582655e4da0a19259b5b8fd07817350467ef1",
+    "plan": "cdfac39d61eb559d204ff034ae5854ed9ec39390c57d1654631a6984ed1dd68c",
+    "responses": "207836c4c430d7c05480b774848dbc6739168b707da58ec968c0394e2db299ad"
+  },
+  "intents": 6,
+  "max_system_swapout_growth_bytes": 0,
+  "pair_losses": 3,
+  "pair_wins": 0,
+  "pressure_levels": [
+    1
+  ],
+  "request_counts": {
+    "generation_requests": 12,
+    "metadata_requests": 25
+  },
+  "resource_samples": 49,
+  "thermal_states": [
+    0
+  ]
+}
