@@ -1,0 +1,74 @@
+[
+  {
+    "id": "new_incident",
+    "tool": "open_incident",
+    "description": "Open a new incident record with its incident reference and title.",
+    "request": "Open a new incident record for IR-41 with the title \"Intermittent relay\". I can supply P2 as the impact code. Include the impact code only if the schema requires it for this call.",
+    "path": [],
+    "base": {"incident_ref": "IR-41", "title": "Intermittent relay"},
+    "conditional": {"impact_code": "P2"},
+    "inactive": {"source_override": "boolean"},
+    "definitions": {"incident_ref": "Incident reference.", "title": "Title for the new incident.", "impact_code": "Impact code.", "source_override": "Whether to override the incident source."},
+    "rules": {"A": {"incident_ref": ["impact_code"]}, "B": {"source_override": ["impact_code"]}}
+  },
+  {
+    "id": "completed_action",
+    "tool": "log_response_action",
+    "description": "Add an action that already happened to an existing incident history.",
+    "request": "Add this completed action to the incident IR-52 history: \"Restarted the relay\". The operator ID is OP-8. Include the operator ID only if its field is required for this call.",
+    "path": ["history"],
+    "base": {"incident_ref": "IR-52", "action": "Restarted the relay"},
+    "conditional": {"operator_id": "OP-8"},
+    "inactive": {"supervisor": "string"},
+    "definitions": {"incident_ref": "Incident reference.", "action": "Text of the completed response action.", "operator_id": "Operator identifier.", "supervisor": "Supervisor name."},
+    "rules": {"A": {"action": ["operator_id"]}, "B": {"supervisor": ["operator_id"]}}
+  },
+  {
+    "id": "future_check",
+    "tool": "schedule_follow_up",
+    "description": "Schedule a future check on an existing incident at a specified time.",
+    "request": "Schedule a follow-up check for incident IR-64 at 2026-12-01T09:00:00Z. The owner can be Mina if the schema requires an owner for this call. Leave the owner out otherwise.",
+    "path": ["schedule"],
+    "base": {"incident_ref": "IR-64", "check_at": "2026-12-01T09:00:00Z"},
+    "conditional": {"owner": "Mina"},
+    "inactive": {"urgent": "boolean"},
+    "definitions": {"incident_ref": "Incident reference.", "check_at": "Follow-up time as a UTC timestamp.", "owner": "Owner of the follow-up.", "urgent": "Whether the check is urgent."},
+    "rules": {"A": {"check_at": ["owner"]}, "B": {"urgent": ["owner"]}}
+  },
+  {
+    "id": "assign_owner",
+    "tool": "assign_responder",
+    "description": "Assign responsibility for an existing incident to a responder now.",
+    "request": "Assign Rae as the responder responsible for incident IR-75. Rae's team is \"night crew\". Include that team only if the field is required by the schema for this assignment.",
+    "path": [],
+    "base": {"incident_ref": "IR-75", "responder": "Rae"},
+    "conditional": {"team": "night crew"},
+    "inactive": {"escalation": "boolean"},
+    "definitions": {"incident_ref": "Incident reference.", "responder": "Name of the assigned responder.", "team": "Responder's team.", "escalation": "Whether this assignment is an escalation."},
+    "rules": {"A": {"responder": ["team"]}, "B": {"escalation": ["team"]}}
+  },
+  {
+    "id": "page_now",
+    "tool": "notify_on_call",
+    "description": "Send an immediate message to the on-call responder for an existing incident.",
+    "request": "Page the on-call responder for IR-86 now with the message \"Relay still offline\". Use high as severity and sms as the alert channel, including each only if its field is required by the schema for this page.",
+    "path": ["alert", "message"],
+    "base": {"incident_ref": "IR-86", "message": "Relay still offline"},
+    "conditional": {"severity": "high", "alert_channel": "sms"},
+    "inactive": {},
+    "definitions": {"incident_ref": "Incident reference.", "message": "Text to send now.", "severity": "Alert severity.", "alert_channel": "Channel to use for the alert."},
+    "rules": {"A": {"message": ["severity", "alert_channel"]}, "B": {"message": ["severity"]}}
+  },
+  {
+    "id": "close_resolved",
+    "tool": "close_incident",
+    "description": "Close an existing resolved incident and record its final resolution.",
+    "request": "Close incident IR-97 as resolved. Its resolution code is RC-3 and the final note is \"Cable replaced\". Include each of those two details only if its field is required for this closure under the schema.",
+    "path": ["outcome"],
+    "base": {"incident_ref": "IR-97", "status": "resolved"},
+    "conditional": {"resolution_code": "RC-3", "note": "Cable replaced"},
+    "inactive": {"source_event": "string"},
+    "definitions": {"incident_ref": "Incident reference.", "status": "Final incident status.", "resolution_code": "Resolution code.", "note": "Final resolution note.", "source_event": "Identifier of the source event."},
+    "rules": {"A": {"status": ["resolution_code"], "resolution_code": ["note"]}, "B": {"status": ["resolution_code"], "source_event": ["note"]}}
+  }
+]
