@@ -1,0 +1,256 @@
+{
+  "arms": {
+    "dependency_summary": {
+      "added_dependency_as_in_required": 5,
+      "both_versions_exact": 0,
+      "exact": 3,
+      "omitted_dependency_as_in_optional": 0,
+      "optional_exact": 0,
+      "outcomes": {
+        "correct": 3,
+        "schema_invalid_arguments": 2,
+        "valid_wrong_arguments": 7
+      },
+      "required_exact": 3,
+      "tokens": 6482
+    },
+    "raw": {
+      "added_dependency_as_in_required": 4,
+      "both_versions_exact": 0,
+      "exact": 3,
+      "omitted_dependency_as_in_optional": 0,
+      "optional_exact": 0,
+      "outcomes": {
+        "correct": 3,
+        "schema_invalid_arguments": 2,
+        "valid_wrong_arguments": 7
+      },
+      "required_exact": 3,
+      "tokens": 6145
+    },
+    "schema_reminder": {
+      "added_dependency_as_in_required": 5,
+      "both_versions_exact": 0,
+      "exact": 3,
+      "omitted_dependency_as_in_optional": 0,
+      "optional_exact": 0,
+      "outcomes": {
+        "correct": 3,
+        "schema_invalid_arguments": 2,
+        "valid_wrong_arguments": 7
+      },
+      "required_exact": 3,
+      "tokens": 6463
+    }
+  },
+  "cells": {
+    "availability|A|dependency_summary": {
+      "outcome": "correct",
+      "tokens": 481,
+      "used_other_version_answer": false
+    },
+    "availability|A|raw": {
+      "outcome": "correct",
+      "tokens": 458,
+      "used_other_version_answer": false
+    },
+    "availability|A|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 481,
+      "used_other_version_answer": false
+    },
+    "availability|B|dependency_summary": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 481,
+      "used_other_version_answer": true
+    },
+    "availability|B|raw": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 458,
+      "used_other_version_answer": true
+    },
+    "availability|B|schema_reminder": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 481,
+      "used_other_version_answer": true
+    },
+    "invoice_options|A|dependency_summary": {
+      "outcome": "correct",
+      "tokens": 513,
+      "used_other_version_answer": false
+    },
+    "invoice_options|A|raw": {
+      "outcome": "correct",
+      "tokens": 486,
+      "used_other_version_answer": false
+    },
+    "invoice_options|A|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 513,
+      "used_other_version_answer": false
+    },
+    "invoice_options|B|dependency_summary": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 506,
+      "used_other_version_answer": true
+    },
+    "invoice_options|B|raw": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 482,
+      "used_other_version_answer": true
+    },
+    "invoice_options|B|schema_reminder": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 506,
+      "used_other_version_answer": true
+    },
+    "map_export|A|dependency_summary": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 637,
+      "used_other_version_answer": false
+    },
+    "map_export|A|raw": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 604,
+      "used_other_version_answer": false
+    },
+    "map_export|A|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 637,
+      "used_other_version_answer": false
+    },
+    "map_export|B|dependency_summary": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 652,
+      "used_other_version_answer": true
+    },
+    "map_export|B|raw": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 604,
+      "used_other_version_answer": false
+    },
+    "map_export|B|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 637,
+      "used_other_version_answer": false
+    },
+    "meter_reading|A|dependency_summary": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 490,
+      "used_other_version_answer": false
+    },
+    "meter_reading|A|raw": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 469,
+      "used_other_version_answer": false
+    },
+    "meter_reading|A|schema_reminder": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 492,
+      "used_other_version_answer": false
+    },
+    "meter_reading|B|dependency_summary": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 485,
+      "used_other_version_answer": true
+    },
+    "meter_reading|B|raw": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 462,
+      "used_other_version_answer": true
+    },
+    "meter_reading|B|schema_reminder": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 485,
+      "used_other_version_answer": true
+    },
+    "parcel_contact|A|dependency_summary": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 561,
+      "used_other_version_answer": false
+    },
+    "parcel_contact|A|raw": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 539,
+      "used_other_version_answer": false
+    },
+    "parcel_contact|A|schema_reminder": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 561,
+      "used_other_version_answer": false
+    },
+    "parcel_contact|B|dependency_summary": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 562,
+      "used_other_version_answer": false
+    },
+    "parcel_contact|B|raw": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 543,
+      "used_other_version_answer": false
+    },
+    "parcel_contact|B|schema_reminder": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 556,
+      "used_other_version_answer": true
+    },
+    "retention_chain|A|dependency_summary": {
+      "outcome": "correct",
+      "tokens": 557,
+      "used_other_version_answer": false
+    },
+    "retention_chain|A|raw": {
+      "outcome": "correct",
+      "tokens": 520,
+      "used_other_version_answer": false
+    },
+    "retention_chain|A|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 557,
+      "used_other_version_answer": false
+    },
+    "retention_chain|B|dependency_summary": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 557,
+      "used_other_version_answer": true
+    },
+    "retention_chain|B|raw": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 520,
+      "used_other_version_answer": true
+    },
+    "retention_chain|B|schema_reminder": {
+      "outcome": "valid_wrong_arguments",
+      "tokens": 557,
+      "used_other_version_answer": true
+    }
+  },
+  "comparisons": {
+    "dependency_summary - raw": {
+      "losses": 0,
+      "wins": 0
+    },
+    "dependency_summary - schema_reminder": {
+      "losses": 0,
+      "wins": 0
+    }
+  },
+  "input_sha256": {
+    "ledger": "ba511edc1179eed8be016d586cc0388ad9ef4c94fb7db091ca324a22897d0ebc",
+    "plan": "e795f401a207c44153841b8057d6e68531e1ab4e83188878a5bee63c3f82d3a1",
+    "responses": "b20743af3ef7f6a6367ac372953892f1019608562623a1551d6f646f17acbed9"
+  },
+  "max_system_swapout_growth_bytes": 0,
+  "pressure_levels": [
+    1
+  ],
+  "request_counts": {
+    "generation_requests": 36,
+    "metadata_requests": 73
+  },
+  "resource_samples": 145,
+  "scope": "exploratory with six synthetic intents",
+  "thermal_states": [
+    0
+  ]
+}
