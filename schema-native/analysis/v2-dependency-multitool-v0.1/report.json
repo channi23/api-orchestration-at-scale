@@ -1,0 +1,318 @@
+{
+  "arms": {
+    "hybrid": {
+      "complete_pairs": 3,
+      "exact": 6,
+      "optional_exact": 3,
+      "outcomes": {
+        "correct": 6,
+        "extraction_malformed": 2,
+        "resolution_rejected": 4
+      },
+      "required_exact": 3,
+      "right_tool": 10
+    },
+    "known_inputs": {
+      "complete_pairs": 6,
+      "exact": 12,
+      "optional_exact": 6,
+      "outcomes": {
+        "correct": 12
+      },
+      "required_exact": 6,
+      "right_tool": 12
+    },
+    "raw": {
+      "complete_pairs": 0,
+      "exact": 3,
+      "optional_exact": 1,
+      "outcomes": {
+        "correct": 3,
+        "schema_invalid_arguments": 2,
+        "valid_wrong_arguments": 7
+      },
+      "required_exact": 2,
+      "right_tool": 12
+    }
+  },
+  "by_intent": {
+    "assign_owner": {
+      "A": {
+        "hybrid": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "valid_wrong_arguments",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "B": {
+        "hybrid": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "valid_wrong_arguments",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "extraction_exact": true,
+      "tool_selected_exact": true
+    },
+    "close_resolved": {
+      "A": {
+        "hybrid": {
+          "outcome": "resolution_rejected",
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "valid_wrong_arguments",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "B": {
+        "hybrid": {
+          "outcome": "resolution_rejected",
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "valid_wrong_arguments",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "extraction_exact": false,
+      "tool_selected_exact": true
+    },
+    "completed_action": {
+      "A": {
+        "hybrid": {
+          "outcome": "extraction_malformed",
+          "tool_matches": false
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "B": {
+        "hybrid": {
+          "outcome": "extraction_malformed",
+          "tool_matches": false
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "valid_wrong_arguments",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "extraction_exact": false,
+      "tool_selected_exact": false
+    },
+    "future_check": {
+      "A": {
+        "hybrid": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "schema_invalid_arguments",
+          "schema_valid": false,
+          "tool_matches": true
+        }
+      },
+      "B": {
+        "hybrid": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "extraction_exact": true,
+      "tool_selected_exact": true
+    },
+    "new_incident": {
+      "A": {
+        "hybrid": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "B": {
+        "hybrid": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "valid_wrong_arguments",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "extraction_exact": true,
+      "tool_selected_exact": true
+    },
+    "page_now": {
+      "A": {
+        "hybrid": {
+          "outcome": "resolution_rejected",
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "schema_invalid_arguments",
+          "schema_valid": false,
+          "tool_matches": true
+        }
+      },
+      "B": {
+        "hybrid": {
+          "outcome": "resolution_rejected",
+          "tool_matches": true
+        },
+        "known_inputs": {
+          "known_tool": true,
+          "outcome": "correct",
+          "schema_valid": true,
+          "tool_matches": true
+        },
+        "raw": {
+          "known_tool": true,
+          "outcome": "valid_wrong_arguments",
+          "schema_valid": true,
+          "tool_matches": true
+        }
+      },
+      "extraction_exact": false,
+      "tool_selected_exact": true
+    }
+  },
+  "extracted_right_tool": 5,
+  "extraction_exact": 3,
+  "input_sha256": {
+    "ledger": "41f43fb8f05f05db1afe8e2f92478159a31f2e1b5be90eb78e78b6850ef83962",
+    "plan": "53864e15916b7d92a9aa4322e7b2e0e6e52fb1cb2b953b52490dbda80f96e77d",
+    "responses": "e9213e22038a98ed9bc67b0900067d13ed9d070543aabb7e0e58f39ce9bf116c"
+  },
+  "intents": 6,
+  "max_system_swapout_growth_bytes": 0,
+  "pair_losses": 0,
+  "pair_wins": 3,
+  "pressure_levels": [
+    1
+  ],
+  "request_counts": {
+    "generation_requests": 18,
+    "metadata_requests": 37
+  },
+  "resource_samples": 73,
+  "thermal_states": [
+    0
+  ],
+  "traffic": {
+    "extract": 5570,
+    "raw": 19302
+  }
+}
