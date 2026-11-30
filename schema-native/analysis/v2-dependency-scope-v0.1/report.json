@@ -1,0 +1,139 @@
+{
+  "arms": {
+    "hybrid": {
+      "complete_pairs": 4,
+      "exact": 9,
+      "optional_exact": 4,
+      "outcomes": {
+        "correct": 9,
+        "resolution_rejected": 2,
+        "valid_wrong_arguments": 1
+      },
+      "required_exact": 5
+    },
+    "known_values": {
+      "complete_pairs": 6,
+      "exact": 12,
+      "optional_exact": 6,
+      "outcomes": {
+        "correct": 12
+      },
+      "required_exact": 6
+    },
+    "raw": {
+      "complete_pairs": 0,
+      "exact": 3,
+      "optional_exact": 0,
+      "outcomes": {
+        "correct": 3,
+        "valid_wrong_arguments": 9
+      },
+      "required_exact": 3
+    }
+  },
+  "by_intent": {
+    "asset_audit": {
+      "A": {
+        "hybrid": "resolution_rejected",
+        "known_values": "correct",
+        "raw": "correct"
+      },
+      "B": {
+        "hybrid": "resolution_rejected",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "value_groups_exact": false
+    },
+    "garden_sample": {
+      "A": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "correct"
+      },
+      "B": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "value_groups_exact": true
+    },
+    "regional_invoice": {
+      "A": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "correct"
+      },
+      "B": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "value_groups_exact": true
+    },
+    "route_export": {
+      "A": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "B": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "value_groups_exact": false
+    },
+    "sensor_voltage": {
+      "A": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "B": {
+        "hybrid": "valid_wrong_arguments",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "value_groups_exact": false
+    },
+    "status_notice": {
+      "A": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "B": {
+        "hybrid": "correct",
+        "known_values": "correct",
+        "raw": "valid_wrong_arguments"
+      },
+      "value_groups_exact": true
+    }
+  },
+  "extraction_exact": 3,
+  "input_sha256": {
+    "ledger": "01869472e686111c85f1ace1a5e99a84452cdb5979f9c241bcf73b87580e75eb",
+    "plan": "60da3a2c785cc7708a5b5435892f6244a477014bda9b41bcbe7f6958b2092c50",
+    "responses": "41374624bfd1719939431d765d102ad58e8097ef2cebdd1845e5db38c7fd144f"
+  },
+  "intents": 6,
+  "max_system_swapout_growth_bytes": 0,
+  "pair_losses": 0,
+  "pair_wins": 4,
+  "pressure_levels": [
+    1
+  ],
+  "request_counts": {
+    "generation_requests": 18,
+    "metadata_requests": 37
+  },
+  "resource_samples": 73,
+  "thermal_states": [
+    0
+  ],
+  "traffic": {
+    "extraction": 1601,
+    "raw": 6594
+  }
+}

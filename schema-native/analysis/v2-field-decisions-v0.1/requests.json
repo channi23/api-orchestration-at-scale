@@ -1,0 +1,32 @@
+{
+  "new_incident": {
+    "request": "Create a new incident record under IR-113, titled \"Coolant pump drift\". The impact code is P3. Include that code only if the schema requires it for this call.",
+    "base": {"incident_ref": "IR-113", "title": "Coolant pump drift"},
+    "conditional": {"impact_code": "P3"}
+  },
+  "completed_action": {
+    "request": "Log the completed action \"Replaced the power module\" in the history for IR-224. I have operator ID OP-19, to include only if the schema makes that field required.",
+    "base": {"incident_ref": "IR-224", "action": "Replaced the power module"},
+    "conditional": {"operator_id": "OP-19"}
+  },
+  "future_check": {
+    "request": "Set up a future follow-up check for IR-335 at 2026-12-03T11:30:00Z. If the schema requires an owner, use Jules. Omit the owner otherwise.",
+    "base": {"incident_ref": "IR-335", "check_at": "2026-12-03T11:30:00Z"},
+    "conditional": {"owner": "Jules"}
+  },
+  "assign_owner": {
+    "request": "Make Nina responsible for incident IR-446 now. Her team is \"day crew\". Include that team only when the assignment schema requires it.",
+    "base": {"incident_ref": "IR-446", "responder": "Nina"},
+    "conditional": {"team": "day crew"}
+  },
+  "page_now": {
+    "request": "Page the on-call responder for IR-557 now. Send the exact text \"Coolant pressure low\". The severity is medium and the alert channel is push. Include each of those two fields only if its field is required for this call.",
+    "base": {"incident_ref": "IR-557", "message": "Coolant pressure low"},
+    "conditional": {"severity": "medium", "alert_channel": "push"}
+  },
+  "close_resolved": {
+    "request": "Close IR-668 with the final status resolved. The resolution code is RC-6 and the final note is \"Sensor recalibrated\". Send each of those two details only if its field is required by the schema.",
+    "base": {"incident_ref": "IR-668", "status": "resolved"},
+    "conditional": {"resolution_code": "RC-6", "note": "Sensor recalibrated"}
+  }
+}

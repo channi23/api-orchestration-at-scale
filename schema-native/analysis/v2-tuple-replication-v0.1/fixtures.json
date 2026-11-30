@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ridge_reading",
+    "tool": "record_weather_reading",
+    "description": "Record a field weather reading.",
+    "path": ["reading"],
+    "fields": [
+      {"text": "sensor code \"ridge\"", "value": "ridge", "schema": {"type": "string", "enum": ["ridge", "valley"]}},
+      {"text": "temperature -3", "value": -3, "schema": {"type": "integer", "enum": [-3, 0, 3]}}
+    ]
+  },
+  {
+    "id": "quiet_schedule",
+    "tool": "schedule_air_filter",
+    "description": "Schedule an air filter operating mode.",
+    "path": ["schedule"],
+    "fields": [
+      {"text": "mode \"quiet\"", "value": "quiet", "schema": {"type": "string", "enum": ["quiet", "boost"]}},
+      {"text": "day \"friday\"", "value": "friday", "schema": {"type": "string", "enum": ["friday", "sunday"]}}
+    ]
+  },
+  {
+    "id": "retention_settings",
+    "tool": "record_probe_settings",
+    "description": "Record probe voltage and retention settings.",
+    "path": ["settings"],
+    "fields": [
+      {"text": "voltage 12", "value": 12, "schema": {"type": "integer", "enum": [6, 12, 24]}},
+      {"text": "retention hours 48", "value": 48, "schema": {"type": "integer", "enum": [36, 48, 72]}}
+    ]
+  },
+  {
+    "id": "lighting_state",
+    "tool": "record_lighting_scene",
+    "description": "Record which lighting scene is enabled.",
+    "path": ["settings", "scene"],
+    "fields": [
+      {"text": "enabled flag false", "value": false, "schema": {"type": "boolean"}},
+      {"text": "scene ID \"ember\"", "value": "ember", "schema": {"type": "string", "enum": ["ember", "tide"]}}
+    ]
+  },
+  {
+    "id": "trail_marker",
+    "tool": "record_trail_marker",
+    "description": "Record a field report for a trail marker.",
+    "path": ["marker"],
+    "fields": [
+      {"text": "marker ID \"cedar\"", "value": "cedar", "schema": {"type": "string", "enum": ["cedar", "birch"]}},
+      {"text": "distance 9", "value": 9, "schema": {"type": "integer", "enum": [4, 9, 14]}},
+      {"text": "verified flag true", "value": true, "schema": {"type": "boolean"}}
+    ]
+  },
+  {
+    "id": "archive_header",
+    "tool": "record_archive_header",
+    "description": "Record a channel object and archive cadence.",
+    "path": ["archive", "header"],
+    "fields": [
+      {"text": "channel object {\"channel\":\"aux\"}", "value": {"channel": "aux"}, "schema": {
+        "type": "object", "properties": {"channel": {"type": "string", "enum": ["aux", "main"]}},
+        "required": ["channel"], "additionalProperties": false
+      }},
+      {"text": "cadence \"weekly\"", "value": "weekly", "schema": {"type": "string", "enum": ["daily", "weekly"]}}
+    ]
+  }
+]

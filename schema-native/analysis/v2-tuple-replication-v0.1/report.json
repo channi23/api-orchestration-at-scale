@@ -1,0 +1,682 @@
+{
+  "arms": {
+    "format_only": {
+      "complete_pairs": 4,
+      "conflict_exact": 6,
+      "exact": 15,
+      "intents_all_four_exact": 1,
+      "outcomes": {
+        "correct": 15,
+        "schema_invalid_arguments": 9
+      },
+      "prompt_and_completion_tokens": 13061,
+      "schema_valid": 15,
+      "tuple_outcomes": {
+        "expected_tuple": 15,
+        "other_or_wrong_values": 7,
+        "requested_values_wrong_order": 2
+      }
+    },
+    "raw": {
+      "complete_pairs": 6,
+      "conflict_exact": 7,
+      "exact": 18,
+      "intents_all_four_exact": 2,
+      "outcomes": {
+        "correct": 18,
+        "schema_invalid_arguments": 6
+      },
+      "prompt_and_completion_tokens": 11944,
+      "schema_valid": 18,
+      "tuple_outcomes": {
+        "expected_tuple": 18,
+        "other_or_wrong_values": 2,
+        "requested_values_wrong_order": 4
+      }
+    },
+    "schema_reminder": {
+      "complete_pairs": 3,
+      "conflict_exact": 6,
+      "exact": 14,
+      "intents_all_four_exact": 0,
+      "outcomes": {
+        "correct": 14,
+        "schema_invalid_arguments": 10
+      },
+      "prompt_and_completion_tokens": 13098,
+      "schema_valid": 14,
+      "tuple_outcomes": {
+        "expected_tuple": 14,
+        "other_or_wrong_values": 8,
+        "requested_values_wrong_order": 2
+      }
+    },
+    "slot_summary": {
+      "complete_pairs": 9,
+      "conflict_exact": 10,
+      "exact": 21,
+      "intents_all_four_exact": 4,
+      "outcomes": {
+        "correct": 21,
+        "schema_invalid_arguments": 3
+      },
+      "prompt_and_completion_tokens": 12856,
+      "schema_valid": 21,
+      "tuple_outcomes": {
+        "expected_tuple": 21,
+        "other_or_wrong_values": 2,
+        "requested_values_wrong_order": 1
+      }
+    }
+  },
+  "cells": {
+    "archive_header|A|forward|format_only": {
+      "outcome": "correct",
+      "tokens": 596,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "archive_header|A|forward|raw": {
+      "outcome": "correct",
+      "tokens": 564,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "archive_header|A|forward|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 596,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "archive_header|A|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 596,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "archive_header|A|reverse|format_only": {
+      "outcome": "correct",
+      "tokens": 596,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "archive_header|A|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 564,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "archive_header|A|reverse|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 596,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "archive_header|A|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 596,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "archive_header|B|forward|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 626,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "archive_header|B|forward|raw": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 594,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "archive_header|B|forward|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 626,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "archive_header|B|forward|slot_summary": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 599,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "archive_header|B|reverse|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 622,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "archive_header|B|reverse|raw": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 590,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "archive_header|B|reverse|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 622,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "archive_header|B|reverse|slot_summary": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 614,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "lighting_state|A|forward|format_only": {
+      "outcome": "correct",
+      "tokens": 533,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|A|forward|raw": {
+      "outcome": "correct",
+      "tokens": 500,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|A|forward|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 570,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "lighting_state|A|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 529,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|A|reverse|format_only": {
+      "outcome": "correct",
+      "tokens": 532,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|A|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 499,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|A|reverse|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 532,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|A|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 532,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|B|forward|format_only": {
+      "outcome": "correct",
+      "tokens": 533,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|B|forward|raw": {
+      "outcome": "correct",
+      "tokens": 500,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|B|forward|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 533,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|B|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 528,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|B|reverse|format_only": {
+      "outcome": "correct",
+      "tokens": 532,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|B|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 499,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|B|reverse|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 532,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "lighting_state|B|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|A|forward|format_only": {
+      "outcome": "correct",
+      "tokens": 510,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|A|forward|raw": {
+      "outcome": "correct",
+      "tokens": 465,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|A|forward|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 510,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|A|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 505,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|A|reverse|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 520,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "quiet_schedule|A|reverse|raw": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 465,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "quiet_schedule|A|reverse|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 520,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "quiet_schedule|A|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 505,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|B|forward|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 520,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "quiet_schedule|B|forward|raw": {
+      "outcome": "correct",
+      "tokens": 470,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|B|forward|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 520,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "quiet_schedule|B|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 505,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|B|reverse|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 520,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "quiet_schedule|B|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 465,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "quiet_schedule|B|reverse|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 520,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "quiet_schedule|B|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 505,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|A|forward|format_only": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|A|forward|raw": {
+      "outcome": "correct",
+      "tokens": 478,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|A|forward|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|A|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|A|reverse|format_only": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|A|reverse|raw": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 478,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "retention_settings|A|reverse|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|A|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|B|forward|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 527,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "retention_settings|B|forward|raw": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 478,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "retention_settings|B|forward|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 527,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "retention_settings|B|forward|slot_summary": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 527,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "retention_settings|B|reverse|format_only": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|B|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 478,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|B|reverse|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "retention_settings|B|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 527,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|A|forward|format_only": {
+      "outcome": "correct",
+      "tokens": 507,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|A|forward|raw": {
+      "outcome": "correct",
+      "tokens": 465,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|A|forward|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 507,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|A|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 507,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|A|reverse|format_only": {
+      "outcome": "correct",
+      "tokens": 508,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|A|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 466,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|A|reverse|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 508,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|A|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 508,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|B|forward|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 507,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "ridge_reading|B|forward|raw": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 465,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "ridge_reading|B|forward|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 507,
+      "tuple": "requested_values_wrong_order",
+      "valid": false
+    },
+    "ridge_reading|B|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 507,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|B|reverse|format_only": {
+      "outcome": "correct",
+      "tokens": 513,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|B|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 471,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|B|reverse|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 513,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "ridge_reading|B|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 508,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|A|forward|format_only": {
+      "outcome": "correct",
+      "tokens": 548,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|A|forward|raw": {
+      "outcome": "correct",
+      "tokens": 497,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|A|forward|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 548,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|A|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 542,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|A|reverse|format_only": {
+      "outcome": "correct",
+      "tokens": 549,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|A|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 498,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|A|reverse|schema_reminder": {
+      "outcome": "correct",
+      "tokens": 549,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|A|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 543,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|B|forward|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 590,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "trail_marker|B|forward|raw": {
+      "outcome": "correct",
+      "tokens": 497,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|B|forward|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 590,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "trail_marker|B|forward|slot_summary": {
+      "outcome": "correct",
+      "tokens": 548,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|B|reverse|format_only": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 591,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "trail_marker|B|reverse|raw": {
+      "outcome": "correct",
+      "tokens": 498,
+      "tuple": "expected_tuple",
+      "valid": true
+    },
+    "trail_marker|B|reverse|schema_reminder": {
+      "outcome": "schema_invalid_arguments",
+      "tokens": 591,
+      "tuple": "other_or_wrong_values",
+      "valid": false
+    },
+    "trail_marker|B|reverse|slot_summary": {
+      "outcome": "correct",
+      "tokens": 544,
+      "tuple": "expected_tuple",
+      "valid": true
+    }
+  },
+  "comparisons": {
+    "format_only - raw": {
+      "pair_losses": 3,
+      "pair_wins": 1
+    },
+    "schema_reminder - format_only": {
+      "pair_losses": 1,
+      "pair_wins": 0
+    },
+    "slot_summary - schema_reminder": {
+      "pair_losses": 0,
+      "pair_wins": 6
+    }
+  },
+  "input_sha256": {
+    "ledger": "c2da1e6cf0e661d6d8dba12e89e840f042863201f4ad00fe076bd139f9d6a159",
+    "plan": "e9014686057ecc5eb3c9a124176c18d57bbc75aad6ca92b5b5c979776c06e726",
+    "responses": "e600f72c73cbd8bcafe6acba84f95dd8351fc8202efb6af47af17d419fb7cb05"
+  },
+  "max_system_swapout_growth_bytes": 0,
+  "pressure_levels": [
+    1
+  ],
+  "request_counts": {
+    "generation_requests": 96,
+    "metadata_requests": 193
+  },
+  "resource_samples": 385,
+  "scope": "six synthetic intents, exploratory",
+  "thermal_states": [
+    0
+  ]
+}

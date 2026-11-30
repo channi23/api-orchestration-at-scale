@@ -1,0 +1,167 @@
+{
+  "arms": {
+    "dependency_summary": {
+      "both_versions_exact": 0,
+      "exact": 3,
+      "outcomes": {
+        "correct": 3,
+        "schema_invalid_arguments": 2,
+        "valid_wrong_arguments": 7
+      }
+    },
+    "raw": {
+      "both_versions_exact": 0,
+      "exact": 3,
+      "outcomes": {
+        "correct": 3,
+        "schema_invalid_arguments": 2,
+        "valid_wrong_arguments": 7
+      }
+    },
+    "with_extraction": {
+      "both_versions_exact": 0,
+      "exact": 0,
+      "outcomes": {
+        "extraction_malformed": 2,
+        "resolution_rejected": 10
+      }
+    },
+    "with_known_values": {
+      "both_versions_exact": 6,
+      "exact": 12,
+      "outcomes": {
+        "correct": 12
+      }
+    }
+  },
+  "by_intent": {
+    "availability": {
+      "extraction_exact": false,
+      "variants": {
+        "A": {
+          "dependency_summary": "correct",
+          "raw": "correct",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        },
+        "B": {
+          "dependency_summary": "valid_wrong_arguments",
+          "raw": "valid_wrong_arguments",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        }
+      }
+    },
+    "invoice_options": {
+      "extraction_exact": false,
+      "variants": {
+        "A": {
+          "dependency_summary": "correct",
+          "raw": "correct",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        },
+        "B": {
+          "dependency_summary": "valid_wrong_arguments",
+          "raw": "valid_wrong_arguments",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        }
+      }
+    },
+    "map_export": {
+      "extraction_exact": false,
+      "variants": {
+        "A": {
+          "dependency_summary": "schema_invalid_arguments",
+          "raw": "schema_invalid_arguments",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        },
+        "B": {
+          "dependency_summary": "valid_wrong_arguments",
+          "raw": "schema_invalid_arguments",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        }
+      }
+    },
+    "meter_reading": {
+      "extraction_exact": false,
+      "variants": {
+        "A": {
+          "dependency_summary": "valid_wrong_arguments",
+          "raw": "valid_wrong_arguments",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        },
+        "B": {
+          "dependency_summary": "valid_wrong_arguments",
+          "raw": "valid_wrong_arguments",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        }
+      }
+    },
+    "parcel_contact": {
+      "extraction_exact": false,
+      "variants": {
+        "A": {
+          "dependency_summary": "valid_wrong_arguments",
+          "raw": "valid_wrong_arguments",
+          "with_extraction": "extraction_malformed",
+          "with_known_values": "correct"
+        },
+        "B": {
+          "dependency_summary": "schema_invalid_arguments",
+          "raw": "valid_wrong_arguments",
+          "with_extraction": "extraction_malformed",
+          "with_known_values": "correct"
+        }
+      }
+    },
+    "retention_chain": {
+      "extraction_exact": false,
+      "variants": {
+        "A": {
+          "dependency_summary": "correct",
+          "raw": "correct",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        },
+        "B": {
+          "dependency_summary": "valid_wrong_arguments",
+          "raw": "valid_wrong_arguments",
+          "with_extraction": "resolution_rejected",
+          "with_known_values": "correct"
+        }
+      }
+    }
+  },
+  "extraction_exact": 0,
+  "extraction_tokens": 1254,
+  "input_sha256": {
+    "baseline": "14b07ba09b99885aa0785c75f3cbf59897d8f8bd1941bac9a0013cd6d2284ad1",
+    "ledger": "84dd103d4936a2db83fcf28673ca1aa6754611fa01fce740311b48bf2eaece25",
+    "plan": "60e5bf2ac280f88cdfef6f015a13b6559c78e77db84bea1115b9686e4ba1953e",
+    "responses": "2051a3d9630a3840dba6b04aa8e4250938395ef4b512eded2ffe80f1eb23053e"
+  },
+  "intents": 6,
+  "max_system_swapout_growth_bytes": 0,
+  "pressure_levels": [
+    1
+  ],
+  "request_counts": {
+    "generation_requests": 6,
+    "metadata_requests": 13
+  },
+  "resource_samples": 25,
+  "scope": "six previously observed synthetic intents with structured request values",
+  "thermal_states": [
+    0
+  ],
+  "token_totals_for_saved_full_arms": {
+    "dependency_summary": 6482,
+    "raw": 6145
+  }
+}

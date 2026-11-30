@@ -1,0 +1,74 @@
+[
+  {
+    "id": "meter_reading",
+    "tool": "record_meter_reading",
+    "path": [],
+    "base": {"station": "ridge"},
+    "conditional": {"unit": "celsius"},
+    "inactive": {"instrument": "string"},
+    "rules": {
+      "A": {"station": ["unit"]},
+      "B": {"instrument": ["unit"]}
+    }
+  },
+  {
+    "id": "invoice_options",
+    "tool": "record_invoice_options",
+    "path": [],
+    "base": {"invoice_id": "A17"},
+    "conditional": {"locale": "en-CA", "pdf": true},
+    "inactive": {},
+    "rules": {
+      "A": {"invoice_id": ["locale", "pdf"]},
+      "B": {"invoice_id": ["locale"]}
+    }
+  },
+  {
+    "id": "parcel_contact",
+    "tool": "record_parcel_contact",
+    "path": ["delivery"],
+    "base": {"locker": "N12"},
+    "conditional": {"recipient_phone": "+15550100012"},
+    "inactive": {"driver": "string"},
+    "rules": {
+      "A": {"locker": ["recipient_phone"]},
+      "B": {"driver": ["recipient_phone"]}
+    }
+  },
+  {
+    "id": "availability",
+    "tool": "record_availability",
+    "path": [],
+    "base": {"available": false},
+    "conditional": {"reason": "maintenance"},
+    "inactive": {"override": "boolean"},
+    "rules": {
+      "A": {"available": ["reason"]},
+      "B": {"override": ["reason"]}
+    }
+  },
+  {
+    "id": "retention_chain",
+    "tool": "record_retention",
+    "path": [],
+    "base": {"record_id": "sample-24"},
+    "conditional": {"trace_id": "trace-18", "days": 30},
+    "inactive": {"debug_id": "string"},
+    "rules": {
+      "A": {"record_id": ["trace_id"], "trace_id": ["days"]},
+      "B": {"record_id": ["trace_id"], "debug_id": ["days"]}
+    }
+  },
+  {
+    "id": "map_export",
+    "tool": "record_map_export",
+    "path": ["profile", "export"],
+    "base": {"tile": "t4", "layer": "roads"},
+    "conditional": {"format": "svg", "quality": 80},
+    "inactive": {"external": "boolean"},
+    "rules": {
+      "A": {"tile": ["format"], "layer": ["quality"]},
+      "B": {"tile": ["quality"], "external": ["format"]}
+    }
+  }
+]
