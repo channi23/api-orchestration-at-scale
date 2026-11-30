@@ -1,0 +1,165 @@
+{
+  "by_intent": {
+    "assign_owner": {
+      "accepted_by_native_grammar": true,
+      "contract_pass": true,
+      "extraction_exact": true,
+      "finish_reason": "stop",
+      "variants": {
+        "A": "correct",
+        "B": "correct"
+      }
+    },
+    "close_resolved": {
+      "accepted_by_native_grammar": true,
+      "contract_pass": true,
+      "extraction_exact": false,
+      "finish_reason": "stop",
+      "variants": {
+        "A": "correct",
+        "B": "correct"
+      }
+    },
+    "completed_action": {
+      "accepted_by_native_grammar": true,
+      "contract_pass": true,
+      "extraction_exact": true,
+      "finish_reason": "stop",
+      "variants": {
+        "A": "correct",
+        "B": "correct"
+      }
+    },
+    "future_check": {
+      "accepted_by_native_grammar": true,
+      "contract_pass": true,
+      "extraction_exact": true,
+      "finish_reason": "stop",
+      "variants": {
+        "A": "correct",
+        "B": "correct"
+      }
+    },
+    "new_incident": {
+      "accepted_by_native_grammar": true,
+      "contract_pass": true,
+      "extraction_exact": true,
+      "finish_reason": "stop",
+      "variants": {
+        "A": "correct",
+        "B": "correct"
+      }
+    },
+    "page_now": {
+      "accepted_by_native_grammar": true,
+      "contract_pass": true,
+      "extraction_exact": true,
+      "finish_reason": "stop",
+      "variants": {
+        "A": "correct",
+        "B": "correct"
+      }
+    }
+  },
+  "comparators": {
+    "per_field": {
+      "complete_pairs": 0,
+      "exact": 0,
+      "extraction_exact": 0,
+      "outcomes": {
+        "extraction_malformed": 6,
+        "incomplete_field_decisions": 6
+      },
+      "tokens": 5891,
+      "validly_selected_right_tool": 0
+    },
+    "two_groups": {
+      "complete_pairs": 3,
+      "exact": 7,
+      "extraction_exact": 2,
+      "outcomes": {
+        "correct": 7,
+        "extraction_malformed": 2,
+        "resolution_rejected": 2,
+        "valid_wrong_arguments": 1
+      },
+      "tokens": 5587,
+      "validly_selected_right_tool": 5
+    }
+  },
+  "constrained": {
+    "complete_pairs": 6,
+    "contract_pass": 6,
+    "exact": 12,
+    "extraction_exact": 5,
+    "outcomes": {
+      "correct": 12
+    },
+    "tokens": 5986
+  },
+  "input_sha256": {
+    "free_report": "57b44fef90cb636b1f7dfa43eed402c3ef3de75a2707d1211c5e868dba9cb361",
+    "ledger": "831ac59bf4f7928ae8f4f2d33144994408acd0de9003299682a9f3b72cc80c84",
+    "plan": "810de3d47a5b2857127097ced1827e3fbc583b9d8be3d15b0b75165e3235ccf1",
+    "responses": "95b7bf350fc78219ebc211b0f3bd54e0bca6426e17b0e994edbe2df760d7e42a"
+  },
+  "intents": 6,
+  "max_system_swapout_growth_bytes": 0,
+  "native_checks": {
+    "assign_owner": {
+      "accepted": 442,
+      "grammar_sha256": "129e74fbb7b94434c7369e7812db6b831a545536998d73d87a45bd642b9cfe7a",
+      "rejected": 51
+    },
+    "close_resolved": {
+      "accepted": 442,
+      "grammar_sha256": "209b4ebeea5bf81d3ae11cab9b8c0c206db31de4ae7b32629df864356e0f12ce",
+      "rejected": 51
+    },
+    "completed_action": {
+      "accepted": 442,
+      "grammar_sha256": "6fa1d3310c8ac751a957e679e3a4dc7a42d97d5db7edf8c7e3cdc2fb29d88658",
+      "rejected": 51
+    },
+    "future_check": {
+      "accepted": 442,
+      "grammar_sha256": "5ec25bbe7b552dd7880957b01d865bb616b2069728b25bd70498ebd8ff126523",
+      "rejected": 51
+    },
+    "new_incident": {
+      "accepted": 442,
+      "grammar_sha256": "6e70efaf0385c8cc1c8235a6a2ec2aee0a74b0fc35d03bb87da69e9e0770bfc2",
+      "rejected": 51
+    },
+    "page_now": {
+      "accepted": 250,
+      "grammar_sha256": "691cfdc604e6f7a3f340753e0fcfb3d711a1765818054759d37d9a1f0075062f",
+      "rejected": 51
+    }
+  },
+  "native_identity": {
+    "helper_sha256": "ba92175f414c12bb702269f51874f5e41f18c012aaf375a13d034cbad3f3238f",
+    "llama_library_sha256": "006d776a6bb9c1c6b62eb41122a5751b8d86521226d2a9d7c4ce177b9b97aa27"
+  },
+  "paired": {
+    "per_field": {
+      "losses": 0,
+      "wins": 6
+    },
+    "two_groups": {
+      "losses": 0,
+      "wins": 3
+    }
+  },
+  "pressure_levels": [
+    1
+  ],
+  "request_counts": {
+    "generation_requests": 6,
+    "metadata_requests": 13
+  },
+  "resource_samples": 25,
+  "thermal_states": [
+    0
+  ]
+}
