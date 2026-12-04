@@ -5,21 +5,11 @@ benchmark. It uses one pinned model and server for all four conditions: raw/free
 minified/free, minified/constrained. There are 1,200 requests: 100 tasks × four arms ×
 (two selection catalogs, 5 and 20 tools, plus the fixed-tool argument condition).
 
-**Current status:** Claude's stage 0 is merged. Corrected E0 completed **1,200/1,200** requests
-on a 16 GiB M4, including a successful pause/resume at 493 saved requests. The
-[full report](analysis/e0-clean-v1/REPORT.md) records pooled raw selection E2E of 85.5% free
-versus 70.5% constrained. There are no engine/request/raw-constraint faults, but 95/600 constrained
-outputs hit the token limit (versus 1/600 free). Read the
-[interpretation](analysis/e0-clean-v1/INTERPRETATION.md) and
-[separate whitespace diagnosis](analysis/e0-whitespace-diagnostic-v1/REPORT.md) before drawing
-research conclusions. The [clean-run key-order audit](analysis/e0-clean-v1/KEY_ORDER.md) shows an order-related mechanism.
-Compact JSON is only a partial workaround; a second engine needs broader
-coverage before training. All recorded clean-run resource checks were normal; the model is unloaded.
-54 package tests and 12 original evaluator tests pass. No training ran.
-The [earlier 588-request pilot](analysis/e0-v1/REPORT.md) remains separate and unchanged.
-See [the resource guide](RESOURCE_GUIDE.md).
-The original `experiment/` tracked files are unchanged.
-`PLAN.md` contains the preregistered predictions and research gates.
+## Results and status
+
+- **E0 completed 1,200 requests** on a 16 GiB M4. Raw tool-selection accuracy was 85.5% with free decoding and 70.5% with constrained decoding. The [full report](analysis/e0-clean-v1/REPORT.md), [key-order audit](analysis/e0-clean-v1/KEY_ORDER.md), and [whitespace diagnosis](analysis/e0-whitespace-diagnostic-v1/REPORT.md) document the outcome and its limits. The [earlier 588-request pilot](analysis/e0-v1/REPORT.md) is a separate record.
+- **E0b completed the order and retry controls.** See the [interpretation](analysis/e0b-amendment3-v1/INTERPRETATION.md) and [locked plan](E0B_PLAN.md) for the decision rules and findings.
+- **v2 is exploratory.** The [draft PR](https://github.com/channi23/api-orchestration-at-scale/pull/7) tracks the benchmark and follow-up experiments. The [research plan](PLAN.md) records the hypotheses and the gates before training.
 
 ## Model-free verification
 
@@ -47,7 +37,6 @@ Prerequisites: Xcode command-line tools (`xcode-select --install`), Python 3.13,
 can manage a native Metal engine outside the container; E0 uses a directly pinned native server
 to keep the experimental backend fixed. See [Docker Model Runner](https://docs.docker.com/ai/model-runner/).
 Close memory-heavy apps. Disk must hold the dataset, build, environment and about 1.8 GB GGUF.
-Memory estimates in the source report remain estimates until this is run.
 
 Get current main, preserve any local changes, then enter `schema-native/`. In terminal 1:
 
