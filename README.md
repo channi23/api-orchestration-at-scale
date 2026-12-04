@@ -1,14 +1,20 @@
-# API orchestration at scale
+# API Orchestration at Scale
 
-Research on how schema representations, decoding constraints and small models affect API tool use.
+This project studies whether small language models can use JSON Schema to select the right API tool and produce the arguments the user intended. The experiments measure schema validity and exact tool-call accuracy separately. A valid call can still contain the wrong value or include a field the user asked to omit.
 
-- **[Representation experiment](experiment/README.md):** the original frozen Qwen3-1.7B experiment,
-  its tasks, catalogs, evaluator and stored results. This experiment is preserved unchanged.
-- **[Schema-native E0](schema-native/README.md):** raw/minified × free/constrained JSON Schema
-  decoding, with paired frozen tasks, runtime preflight, resumable runs and failure reporting.
-- **[Research plan](schema-native/PLAN.md)** and **[validation record](schema-native/analysis/e0-readiness/VALIDATION.md)**:
-  predictions, reproducibility checks, observed engine limits and gates before training.
+## Results and current work
 
-E0 runs locally on a 16 GB Apple Silicon Mac. See the E0 README for exact setup and run commands.
-The first real benchmark is preserved at 588/1,200 requests after a host-resource stop; see the [partial report](schema-native/analysis/e0-v1/REPORT.md) and [resource guide](schema-native/RESOURCE_GUIDE.md). LoRA (E1) and contrastive training (E2) remain deferred
-until the decoding/engine issues and unseen-schema evaluation datasets are ready.
+| Study | What it tests | Evidence |
+| --- | --- | --- |
+| Schema representation | How five ways of presenting the same tool catalog affect tool selection and argument accuracy. | [Results](experiment/analysis/full-v2/REPORT.md) · [Reproduction guide](experiment/README.md) |
+| E0 | Free versus constrained decoding with raw and minified schemas on 1,200 paired requests. | [Interpretation](schema-native/analysis/e0-clean-v1/INTERPRETATION.md) · [Run report](schema-native/analysis/e0-clean-v1/REPORT.md) |
+| E0b | The effect of enforced JSON object key order and a strategy that retries invalid free outputs with constraints. | [Interpretation](schema-native/analysis/e0b-amendment3-v1/INTERPRETATION.md) · [Run report](schema-native/analysis/e0b-amendment3-v1/REPORT.md) |
+| v2 | A broader exploratory benchmark and a prototype that extracts the user's intent before applying schema rules in code. | [Exploratory baseline](https://github.com/channi23/api-orchestration-at-scale/blob/bc02559/schema-native/analysis/v2-exploratory-baseline-v0.1/RESULTS.md) · [Prototype results](https://github.com/channi23/api-orchestration-at-scale/blob/bc02559/schema-native/analysis/v2-field-grammar-v0.1/RESULTS.md) · [Draft PR](https://github.com/channi23/api-orchestration-at-scale/pull/7) |
+
+E0b isolated an 18-percentage-point key-order effect on the pooled tool-selection tasks for one model and decoder. The v2 prototype results are exploratory. The next comparison evaluates direct constrained generation and structured extraction followed by code on held-out schemas. Training remains gated pending a larger held-out evaluation.
+
+## Reproduce the experiments
+
+- [Schema-native setup and commands](schema-native/README.md)
+- [E0b protocol](schema-native/E0B_PLAN.md)
+- [Apple Silicon resource guide](schema-native/RESOURCE_GUIDE.md)
